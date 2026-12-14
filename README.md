@@ -1,16 +1,24 @@
-## Hi there 👋
+# Dixin Liu
 
-<!--
-**dixinliu/dixinliu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data & cloud pipeline engineer** — Python, SQL, ETL, data quality, pipeline observability.
 
-Here are some ideas to get you started:
+I build pipelines that are still correct after month three: idempotent loads, quality gates that block bad publishes instead of bad dashboards, retries that respect the API you are calling, and a report that says what changed and what it cost.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected projects
+
+| Project | What it demonstrates |
+| --- | --- |
+| [multi-source-etl-pipeline](https://github.com/dixinliu/multi-source-etl-pipeline) | Batch ETL from CSV + JSONL into a tested star schema. Staging → typed transforms → six quality checks → publish, with rollback when a gate fails. Airflow DAG included; unit tests on the transform and gate logic. |
+| [incremental-scraper-pipeline](https://github.com/dixinliu/incremental-scraper-pipeline) | Incremental collection that survives rate limits: exponential backoff on 429/5xx, fingerprint dedupe, per-run and per-error logging, four alert rules. |
+| [pipeline-observability](https://github.com/dixinliu/pipeline-observability) | Operational reporting built from run history: success rate, p50/p95 duration, row-count drift, scanned bytes converted to cost, rendered as a Markdown health report. |
+
+## How I work
+
+- Small, reviewable increments; tests around the parts that decide whether data is correct.
+- Documentation that a hiring manager or a teammate can read without asking me: README, case study, and the trade-offs I chose.
+- Contract-friendly: scoped deliverables, clear acceptance criteria, no surprises at handover.
+
+## Availability
+
+Open to contract and part-time engagements in data engineering, ETL/ELT, automation and operational reporting.
+Based in Shenyang, China (UTC+8). Comfortable with async collaboration and overlap with EU/US mornings.
