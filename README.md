@@ -1,6 +1,6 @@
-# Dixin Liu
+# Dauvex
 
-**Data & cloud pipeline engineer** — Python, SQL, ETL, data quality, pipeline observability.
+**Dauvex** — a one-person data & cloud pipeline practice. **Data engineering:** Python, SQL, ETL, data quality, pipeline observability.
 
 I build pipelines that are still correct after month three: idempotent loads, quality gates that block bad publishes instead of bad dashboards, retries that respect the API you are calling, and a report that says what changed and what it cost.
 
