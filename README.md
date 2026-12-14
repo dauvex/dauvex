@@ -1,8 +1,8 @@
 # Dauvex
 
-**Dauvex** — a one-person data & cloud pipeline practice. **Data engineering:** Python, SQL, ETL, data quality, pipeline observability.
+**Data & cloud pipeline engineering** — Python, SQL, ETL, data quality, pipeline observability.
 
-I build pipelines that are still correct after month three: idempotent loads, quality gates that block bad publishes instead of bad dashboards, retries that respect the API you are calling, and a report that says what changed and what it cost.
+Dauvex is the name I work under for contract engagements. I build pipelines that are still correct after month three: idempotent loads, quality gates that block bad publishes instead of bad dashboards, retries that respect the API you are calling, and a report that says what changed and what it cost.
 
 ## Selected projects
 
@@ -15,7 +15,7 @@ I build pipelines that are still correct after month three: idempotent loads, qu
 ## How I work
 
 - Small, reviewable increments; tests around the parts that decide whether data is correct.
-- Documentation that a hiring manager or a teammate can read without asking me: README, case study, and the trade-offs I chose.
+- Documentation a teammate can read without asking me: README, case study, and the trade-offs behind each decision.
 - Contract-friendly: scoped deliverables, clear acceptance criteria, no surprises at handover.
 
 ## Availability
