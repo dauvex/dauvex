@@ -8,9 +8,9 @@ I build pipelines that are still correct after month three: idempotent loads, qu
 
 | Project | What it demonstrates |
 | --- | --- |
-| [multi-source-etl-pipeline](https://github.com/dixinliu/multi-source-etl-pipeline) | Batch ETL from CSV + JSONL into a tested star schema. Staging → typed transforms → six quality checks → publish, with rollback when a gate fails. Airflow DAG included; unit tests on the transform and gate logic. |
-| [incremental-scraper-pipeline](https://github.com/dixinliu/incremental-scraper-pipeline) | Incremental collection that survives rate limits: exponential backoff on 429/5xx, fingerprint dedupe, per-run and per-error logging, four alert rules. |
-| [pipeline-observability](https://github.com/dixinliu/pipeline-observability) | Operational reporting built from run history: success rate, p50/p95 duration, row-count drift, scanned bytes converted to cost, rendered as a Markdown health report. |
+| [multi-source-etl-pipeline](https://github.com/dauvex/multi-source-etl-pipeline) | Batch ETL from CSV + JSONL into a tested star schema. Staging → typed transforms → six quality checks → publish, with rollback when a gate fails. Airflow DAG included; unit tests on the transform and gate logic. |
+| [incremental-scraper-pipeline](https://github.com/dauvex/incremental-scraper-pipeline) | Incremental collection that survives rate limits: exponential backoff on 429/5xx, fingerprint dedupe, per-run and per-error logging, four alert rules. |
+| [pipeline-observability](https://github.com/dauvex/pipeline-observability) | Operational reporting built from run history: success rate, p50/p95 duration, row-count drift, scanned bytes converted to cost, rendered as a Markdown health report. |
 
 ## How I work
 
