@@ -1,24 +1,27 @@
 # Dauvex
 
-**Data & cloud pipeline engineering** — Python, SQL, ETL, data quality, pipeline observability.
+I build data pipelines that are still correct in month three.
 
-Dauvex is the name I work under for contract engagements. I build pipelines that are still correct after month three: idempotent loads, quality gates that block bad publishes instead of bad dashboards, retries that respect the API you are calling, and a report that says what changed and what it cost.
+The work usually starts the same way. A nightly CSV export, a partner feed in JSONL, and a spreadsheet two people still edit by hand. Prices disagree between sources, nobody can say which row is right, and the retries have been hitting an API that answers 429. I put all three into one schema, run quality checks on every load, and hold the publish when a check fails, so a wrong number never reaches a dashboard.
 
-## Selected projects
+## What is here
 
-| Project | What it demonstrates |
-| --- | --- |
-| [multi-source-etl-pipeline](https://github.com/dauvex/multi-source-etl-pipeline) | Batch ETL from CSV + JSONL into a tested star schema. Staging → typed transforms → six quality checks → publish, with rollback when a gate fails. Airflow DAG included; unit tests on the transform and gate logic. |
-| [incremental-scraper-pipeline](https://github.com/dauvex/incremental-scraper-pipeline) | Incremental collection that survives rate limits: exponential backoff on 429/5xx, fingerprint dedupe, per-run and per-error logging, four alert rules. |
-| [pipeline-observability](https://github.com/dauvex/pipeline-observability) | Operational reporting built from run history: success rate, p50/p95 duration, row-count drift, scanned bytes converted to cost, rendered as a Markdown health report. |
+**[multi-source-etl-pipeline](https://github.com/dauvex/multi-source-etl-pipeline)** - CSV, JSONL and HTTP into a star schema. Ten quality checks, snapshot rollback when a check fails, backfill across a date range. 44 tests, CI on Python 3.10 through 3.12.
 
-## How I work
+**[incremental-scraper-pipeline](https://github.com/dauvex/incremental-scraper-pipeline)** - per-site config, a token bucket and robots matching to stay inside rate limits, fingerprint dedupe, a price history table, five alert rules. 52 tests.
 
-- Small, reviewable increments; tests around the parts that decide whether data is correct.
-- Documentation a teammate can read without asking me: README, case study, and the trade-offs behind each decision.
-- Contract-friendly: scoped deliverables, clear acceptance criteria, no surprises at handover.
+**[pipeline-observability](https://github.com/dauvex/pipeline-observability)** - run history into success rate, p50 and p95, volume drift, spend against a monthly budget, week over week comparison, and outlier flags. CSV or JSON export. 35 tests.
 
-## Availability
+131 tests across the three, standard library only. Every repo runs its demo without installing a dependency, which matters when you are handed a machine you are not allowed to change.
 
-Open to contract and part-time engagements in data engineering, ETL/ELT, automation and operational reporting.
-Based in Shenyang, China (UTC+8). Comfortable with async collaboration and overlap with EU/US mornings.
+## Current focus
+
+Cost and drift visibility for small pipelines. Right now that means a Postgres adapter for the run recorder, and a stricter check for partial loads that report success.
+
+## Working with me
+
+Python and SQL, on Airflow or cron, against Postgres, BigQuery or Snowflake. Given a choice I extend what you already run rather than hand you a second stack to maintain.
+
+Shenyang, China (UTC+8). Mornings overlap with Europe, evenings with the US. Open an issue or a discussion in any repo, or reach me through [Upwork](https://www.upwork.com/freelancers/~0190357a48a4acdf15).
+
+Required Notice: Copyright (c) 2026 Dauvex. Code in these repositories is source-available under the PolyForm Noncommercial License 1.0.0. Commercial use needs a separate written license.
