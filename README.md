@@ -23,5 +23,3 @@ Cost and drift visibility for small pipelines. Right now that means a Postgres a
 Python and SQL, on Airflow or cron, against Postgres, BigQuery or Snowflake. Given a choice I extend what you already run rather than hand you a second stack to maintain.
 
 Shenyang, China (UTC+8). Mornings overlap with Europe, evenings with the US. Open an issue or a discussion in any repo, or reach me through [Upwork](https://www.upwork.com/freelancers/~0190357a48a4acdf15).
-
-Required Notice: Copyright (c) 2026 Dauvex. Code in these repositories is source-available under the PolyForm Noncommercial License 1.0.0. Commercial use needs a separate written license.
